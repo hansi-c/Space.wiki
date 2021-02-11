@@ -1,3 +1,5 @@
 Useful resources:
 
-[https://www.youtube.com/watch?v=VoTGkcxONdw](https://www.youtube.com/watch?v=VoTGkcxONdw)
+[Shader shenanigans](https://www.youtube.com/watch?v=VoTGkcxONdw)
+
+[Verteilung Sterne in Galaxie](https://www.youtube.com/watch?v=aTqR9OA5pLE)
