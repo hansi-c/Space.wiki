@@ -22,7 +22,7 @@ Das klingt zunächst stark nach Civilization, aber es ist eigentlich ganz anders
 
 Oder besser doch nur die Menschen, weil die anderen Lebensformen auf gewisse Art nur Passagiere sind. Es sind keine Vertreter ihrer Spezies, die das Schiff bauen. Das schmälert natürlich nicht ihren Beitrag, den sie zum Bau beitragen. Sie existieren, damit wir sie verwenden. Als Nahrung (Obst, Gemüse, Getreide, Fleisch, ...), Materialien (Holz, ...), Medizin (Antibiotika, ...) usw.
 
-Wir sind jedoch die einzigen, die andere Lebensformen auf so vielfältige Art verwenden können. Wir können über den Umweg der Technik vieles aus der Natur kopieren. Die anderen Lebensformen haben noch keine so komplexen technischen Hilfsmittel erfunden und können von unseren nur die einfachsten benutzen. Das könnte schwierig sein, in eine Handlung zu packen. Oder in ein Gameplay.
+Wir sind jedoch die einzigen, die andere Lebensformen so vielfältig verwenden können. Wir können über den Umweg der Technik vieles aus der Natur kopieren. Die anderen Lebensformen haben noch keine so komplexen technischen Hilfsmittel erfunden und können von unseren nur die einfachsten benutzen. Sollte deshalb das Spiel aus der Sicht derjenigen Spezies gespielt werden, die die Technik vorantreibt?
 
 ### Useful resources:
 
