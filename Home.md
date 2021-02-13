@@ -8,6 +8,9 @@ Alter der Sonne: 4,6 Milliarden Jahre. Wenn die Sonne 5,5 Milliarden Jahre alt i
 
 Quote: "We have a wonderful planet. A fertile garden that is ripe to create complexity and we have a 100 Million years to farm it."
 
+
+
+
 ### Useful resources:
 
 [Shader shenanigans](https://www.youtube.com/watch?v=VoTGkcxONdw) (Youtube)
