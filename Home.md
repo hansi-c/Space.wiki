@@ -18,6 +18,6 @@ Es könnte aber auch irgendwann dazwischen starten, zu einem fiktiven Zeitpunkt,
 
 ### Useful resources:
 
-[Shader shenanigans](https://www.youtube.com/watch?v=VoTGkcxONdw) (Youtube)
+[Shader shenanigans](https://youtu.be/VoTGkcxONdw?t=477) (Youtube)
 
 [Verteilung Sterne in Galaxie](https://youtu.be/aTqR9OA5pLE?t=78) (Youtube)
