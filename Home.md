@@ -10,7 +10,9 @@ In Verbindung mit "Cosmic knowledge and the long-term strategy of the human race
 
 Quote: "We have a wonderful planet. A fertile garden that is ripe to create complexity and we have a 100 million years to farm it."
 
+Es könnte aber auch schon jetzt starten. Dann würde es 100 Millionen Jahre auf der Erde spielen, bevor es zum Space game wird.
 
+Quote: "Earth will provide a livable home for at least 100 million years, perhaps longer. We have been given the precious gift of cosmic time. What will we do with it? _**We are the first generation of human beings to have this challenge.**_"
 
 
 ### Useful resources:
