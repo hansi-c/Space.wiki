@@ -16,7 +16,7 @@ Quote: _"Earth will provide a livable home for at least 100 million years, perha
 
 Es könnte aber auch irgendwann dazwischen starten. Zu einem fiktiven Zeitpunkt, zu dem interstellar space travel möglich ist. Dann wäre das Game von Anfang an ein Space game.
 
-Wir können jetzt diesen Aspekt in diesem Spiel verarbeiten und später ein Follow Up game machen, was als Prequel zu verstehen ist. In dem können wir uns auf die Zeit vor Space travel fokussieren und wie wir Menschen es so weit geschafft haben. Welche Technologien, aber auch welche Formen von Zusammenleben allen Lebens auf dem Planeten dazu geführt haben, dass wir das Leben, das auf der Erde entstanden ist, vom Planeten hinaus in die Galaxie auf einen anderen Planeten bringen können, damit es dort weiter lebt. Es würde dann auf einem ganzen Planeten spielen.
+Wir können jetzt diesen Aspekt in diesem Spiel verarbeiten und später ein Follow Up game machen, was als Prequel zu verstehen ist. In dem können wir uns auf die Zeit vor Space travel fokussieren und wie wir Menschen es so weit geschafft haben. Welche Technologien, aber auch welche Formen von Zusammenleben allen Lebens auf dem Planeten dazu geführt haben, dass wir das Leben, das auf der Erde entstanden ist, vom Planeten hinaus in die Galaxie auf einen anderen Planeten bringen können, wo es weiter lebt. Es würde dann auf einem ganzen Planeten spielen.
 
 Das klingt zunächst stark nach Civilization, aber es ist eigentlich ganz anders. Man spielt nämlich nicht eine Zivilisation, deren Ziel die Raumfahrt ist, sondern man spielt alle zusammen als eine Einheit. Und nicht nur die Menschen, sondern auch alle Tiere. Sogar auch die Pflanzen und Bakterien und Einzeller usw. Das gesamte Leben, das auf der Erde existiert.
 
