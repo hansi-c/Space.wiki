@@ -4,7 +4,7 @@
 
 [Temperaturentwicklung auf der Erde im Lebenszyklus der Sonne](https://de.wikipedia.org/wiki/Sonne#Hauptreihenstern) (Wikipedia)
 
-Alter der Sonne: 4,6 Milliarden Jahre. Wenn die Sonne 5,5 Milliarden Jahre alt ist, ist die Oberflächentemperatur auf der Erde um 30°C gestiegen. Das könnte eine obere Grenze für die Zeit sein, in der das Game startet.
+Alter der Sonne: 4,6 Milliarden Jahre. Wenn die Sonne 5,5 Milliarden Jahre alt ist, ist die Oberflächentemperatur auf der Erde um 30°C gestiegen. Das könnte eine obere Grenze für die Zeit sein, in der das Game startet. Es wäre in fast 1 Milliarde Jahren, zb im Jahr 1.000.002.021.
 
 In Verbindung mit _Cosmic knowledge and the long-term strategy of the human race_ sollte das Game aber schon früher starten. In 100 Millionen Jahren.
 
