@@ -20,7 +20,7 @@ Wir können jetzt diesen Aspekt in diesem Spiel verarbeiten und später ein Foll
 
 Das klingt zunächst stark nach Civilization, aber es ist eigentlich ganz anders. Man spielt nämlich nicht eine Zivilisation, deren Ziel die Raumfahrt ist, sondern man spielt alle zusammen als eine Einheit. Und nicht nur die Menschen, sondern auch alle Tiere. Sogar auch die Pflanzen und Bakterien und Einzeller usw. Das gesamte Leben, das auf der Erde existiert.
 
-Oder besser doch nur die Menschen, weil die anderen Lebensformen von einem gewissen Standpunkt aus nur Passagiere sind, die nicht in der Lage sind, das Schiff zu bauen. Das schmälert natürlich nicht ihren Beitrag, den sie zum Bau beitragen. Sie existieren, damit wir sie verwenden. Als Nahrung (Obst, Gemüse, Getreide, Fleisch, ...), Materialien (Holz, ...), Medizin (Antibiotika, ...) usw.
+Oder besser doch nur die Menschen, weil die anderen Lebensformen auf gewisse Art nur Passagiere sind, die nicht in der Lage sind, das Schiff zu bauen. Das schmälert natürlich nicht ihren Beitrag, den sie zum Bau beitragen. Sie existieren, damit wir sie verwenden. Als Nahrung (Obst, Gemüse, Getreide, Fleisch, ...), Materialien (Holz, ...), Medizin (Antibiotika, ...) usw.
 
 Wir sind jedoch die einzigen, die andere Lebensformen auf so vielfältige Art verwenden können. Wir können über den Umweg der Technik vieles aus der Natur kopieren. Die anderen Lebensformen haben noch keine so komplexen technischen Hilfsmittel erfunden und können von unseren nur die einfachsten benutzen. Das könnte schwierig sein, in eine Handlung zu packen. Oder in ein Gameplay.
 
