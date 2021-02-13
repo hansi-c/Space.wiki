@@ -8,7 +8,7 @@ Alter der Sonne: 4,6 Milliarden Jahre. Wenn die Sonne 5,5 Milliarden Jahre alt i
 
 In Verbindung mit "Cosmic knowledge and the long-term strategy of the human race" sollte das Game aber schon früher starten. In 100 Millionen Jahren.
 
-Quote: _"We have a wonderful planet. A fertile garden that is ripe to create complexity and we have a 100 million years to farm it."_
+Quote: _"We have a wonderful planet. A fertile garden that is ripe to create complexity and we have a 100 million years to farm it."_ [https://youtu.be/4MBsBChHsQY?t=4798](https://youtu.be/4MBsBChHsQY?t=4798)
 
 Es könnte aber auch schon jetzt starten. Dann würde es 100 Millionen Jahre auf der Erde spielen, bevor es zum Space game wird.
 
