@@ -4,7 +4,7 @@ Useful resources:
 
 [Verteilung Sterne in Galaxie](https://www.youtube.com/watch?v=aTqR9OA5pLE) (Youtube)
 
-[Cosmic knowledge and the long-term strategy of the human race](https://youtu.be/4MBsBChHsQY?t=1215) (Youtube)
+[Cosmic knowledge and the long-term strategy of the human race](https://youtu.be/4MBsBChHsQY?t=1215) (Youtube) One hour talk with 20 minutes of discussion following.
 
 [Temperaturentwicklung auf der Erde im Lebenszyklus der Sonne](https://de.wikipedia.org/wiki/Sonne#Hauptreihenstern) (Wikipedia)
 
