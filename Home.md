@@ -14,7 +14,9 @@ Es könnte aber auch schon jetzt starten. Dann würde es 100 Millionen Jahre lan
 
 Quote: _"Earth will provide a livable home for at least 100 million years, perhaps longer. We have been given the precious gift of cosmic time. What will we do with it? **We are the first generation of human beings to have this challenge.**"_ [https://youtu.be/4MBsBChHsQY?t=3993](https://youtu.be/4MBsBChHsQY?t=3993)
 
-Es könnte aber auch irgendwann dazwischen starten. Zu einem fiktiven Zeitpunkt, zu dem interstellar space travel möglich ist. Dann wäre das Game von Anfang an ein Space game. Wir können jetzt diesen Aspekt in diesem Spiel verarbeiten und später ein Follow Up game machen, was als Prequel zu verstehen ist. In dem könnte man sich auf die Zeit vor Space travel fokussieren wie wir Menschen es so weit geschafft haben. Es würde dann auf einem ganzen Planeten spielen. Es wäre wahrscheinlich vorallem eine Wirtschaftssimulation ;) 
+Es könnte aber auch irgendwann dazwischen starten. Zu einem fiktiven Zeitpunkt, zu dem interstellar space travel möglich ist. Dann wäre das Game von Anfang an ein Space game.
+
+Wir können jetzt diesen Aspekt in diesem Spiel verarbeiten und später ein Follow Up game machen, was als Prequel zu verstehen ist. In dem könnte man sich auf die Zeit vor Space travel fokussieren wie wir Menschen es so weit geschafft haben. Es würde dann auf einem ganzen Planeten spielen. Es wäre wahrscheinlich vorallem eine Wirtschaftssimulation ;) 
 
 ### Useful resources:
 
