@@ -16,7 +16,11 @@ Quote: _"Earth will provide a livable home for at least 100 million years, perha
 
 Es könnte aber auch irgendwann dazwischen starten. Zu einem fiktiven Zeitpunkt, zu dem interstellar space travel möglich ist. Dann wäre das Game von Anfang an ein Space game.
 
-Das sollte dieses Spiel werden.
+Das sollte dieses Spiel werden. Ein Space game, in dem man von Anfang an in andere Sonnensysteme reisen kann. Im Verlauf des Spiels kann man auch in andere Galaxien. Ziel ist es, mindestens einen Vertreter irgendeiner Lebensform, die auf der Erde entstanden ist, am Leben zu haben. Egal ob auf einem Planeten, einer Raumstation, einem Raumschiff. Die DNA muss in einem lebenden Organismus vorhanden sein.
+
+Demnach gibt es folgende Bedrohungen: Planeten können von ihren Sternen verbrannt und alles Leben vernichtet werden. Oder Leben kann im Weltraum aus dem schützenden Container entkommen und stirbt dann im leeren Raum.
+
+Wenn zB eine Alienrasse kommt und alle Lebensformen von der Erde versklavt bzw den Platz einnimmt, den jetzt die Menschen auf der Erde haben, geht dann das Spiel immer noch weiter?
 
 Wir können also diesen Aspekt jetzt in diesem Spiel verarbeiten und später ein Follow Up game machen, was als Prequel zu verstehen ist. In dem können wir uns auf die Zeit vor Space travel fokussieren und wie wir Menschen es so weit geschafft haben. Welche Technologien, aber auch welche Formen von Zusammenleben allen Lebens auf dem Planeten dazu geführt haben, dass wir das Leben, das auf der Erde entstanden ist, vom Planeten hinaus in die Galaxie auf einen anderen Planeten bringen können, wo es weiter lebt. Es würde dann auf dem ganzen Planeten spielen.
 
