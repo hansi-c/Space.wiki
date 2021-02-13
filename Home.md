@@ -1,1 +1,1 @@
-Home
+[Phases of the game](https://github.com/hansi-c/Space/wiki/Phases-of-the-game)
