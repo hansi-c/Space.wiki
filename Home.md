@@ -20,4 +20,4 @@ Es könnte aber auch irgendwann dazwischen starten, zu einem fiktiven Zeitpunkt,
 
 [Shader shenanigans](https://www.youtube.com/watch?v=VoTGkcxONdw) (Youtube)
 
-[Verteilung Sterne in Galaxie](https://youtu.be/aTqR9OA5pLE?t=77) (Youtube)
+[Verteilung Sterne in Galaxie](https://youtu.be/aTqR9OA5pLE?t=78) (Youtube)
