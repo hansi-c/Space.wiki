@@ -20,4 +20,4 @@ Es könnte aber auch irgendwann dazwischen starten, zu einem fiktiven Zeitpunkt,
 
 [Shader shenanigans: Drawing outlines around 3D objects](https://youtu.be/VoTGkcxONdw?t=477) (Youtube)
 
-[Science Bites zu dunkler Materie: Verteilung Sterne in Galaxie](https://youtu.be/aTqR9OA5pLE?t=78) (Youtube)
+[Verteilung Sterne in Galaxie (Science Bites zu dunkler Materie)](https://youtu.be/aTqR9OA5pLE?t=78) (Youtube)
