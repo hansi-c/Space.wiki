@@ -6,7 +6,7 @@
 
 Alter der Sonne: 4,6 Milliarden Jahre. Wenn die Sonne 5,5 Milliarden Jahre alt ist, ist die Oberflächentemperatur auf der Erde um 30°C gestiegen. Das könnte eine obere Grenze für die Zeit sein, in der das Game startet. Es wäre in ca 1 Milliarde Jahren, zb im Jahr 1.000.002.021.
 
-In Verbindung mit _Cosmic knowledge and the long-term strategy of the human race_ sollte das Game aber schon früher starten. In 100 Millionen Jahren, also einem Zehntel davon.
+In Verbindung mit _Cosmic knowledge and the long-term strategy of the human race_ sollte das Game aber schon früher starten. In 100 Millionen Jahren, also in einem Zehntel der Zeit.
 
 Quote: _"We have a wonderful planet. A fertile garden that is ripe to create complexity and we have a 100 million years to farm it."_ [https://youtu.be/4MBsBChHsQY?t=4798](https://youtu.be/4MBsBChHsQY?t=4798)
 
