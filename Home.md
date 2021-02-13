@@ -1,4 +1,4 @@
-# Staging
+# Setting the stage for the game
 
 [Cosmic knowledge and the long-term strategy of the human race](https://youtu.be/4MBsBChHsQY?t=1215) (Youtube) One hour talk with 20 minutes of discussion following.
 
