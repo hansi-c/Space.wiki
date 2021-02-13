@@ -1,6 +1,6 @@
 # Setting the stage for the game
 
-[Cosmic knowledge and the long-term strategy of the human race](https://youtu.be/4MBsBChHsQY?t=1215) (Youtube channel von Hubble Space Telescope) One hour talk with 20 minutes of discussion following.
+[Cosmic knowledge and the long-term strategy of the human race](https://youtu.be/4MBsBChHsQY?t=1215) (Youtube) Hubble Space Telescope channel. One hour talk with 20 minutes of discussion following.
 
 [Temperaturentwicklung auf der Erde im Lebenszyklus der Sonne](https://de.wikipedia.org/wiki/Sonne#Hauptreihenstern) (Wikipedia)
 
