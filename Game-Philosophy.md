@@ -37,10 +37,10 @@
 **The End of Planets: **
 * is most closely related to time
 * can have multiple reasons:
-> orbit moves out of habitable zone
-> destruction through alien force
-> planetary civil war
-> atmosphere poisoning
+> > orbit moves out of habitable zone
+> > destruction through alien force
+> > planetary civil war
+> > atmosphere poisoning
 
 **Evolution: **
 * eventually leads to robotically engineered biological life
